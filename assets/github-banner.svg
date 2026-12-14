@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" font-family="Arial, 'Segoe UI', sans-serif" role="img" aria-labelledby="title description">
+  <title id="title">Mahdi Ghorbani — AI Engineer</title>
+  <desc id="description">LLM, RAG and AI Agents. Building AI tools with evidence you can trace. Python, FastAPI and LangGraph. mghorbani-dev.ir.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1600" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#101E2E"/>
+      <stop offset="1" stop-color="#16172F"/>
+    </linearGradient>
+    <radialGradient id="teal-glow">
+      <stop stop-color="#00F5D4" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purple-glow">
+      <stop stop-color="#A17AFF" stop-opacity="0.19"/>
+      <stop offset="1" stop-color="#A17AFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="1520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F5D4"/>
+      <stop offset="1" stop-color="#C580FF"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="1130" y1="220" x2="1490" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F5D4"/>
+      <stop offset="1" stop-color="#C580FF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#69D5D1" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="480" fill="url(#background)"/>
+  <ellipse cx="800" cy="520" rx="700" ry="440" fill="url(#teal-glow)"/>
+  <ellipse cx="1460" cy="90" rx="520" ry="390" fill="url(#purple-glow)"/>
+  <rect width="1600" height="480" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1599" height="479" rx="18" fill="none" stroke="#7895B4" stroke-opacity="0.16"/>
+  <rect x="80" y="0" width="1440" height="3" fill="url(#accent)"/>
+
+  <circle cx="86" cy="68" r="5" fill="#00F5D4"/>
+  <text x="104" y="75" font-size="20" font-weight="600" letter-spacing="3" fill="#B8CADC">AI ENGINEER · SOFTWARE DEVELOPER</text>
+  <text x="80" y="170" font-size="78" font-weight="700" letter-spacing="-2.5" fill="#FFFFFF">Mahdi Ghorbani</text>
+  <text x="82" y="230" font-size="35" font-weight="600" fill="#00F5D4">LLM<tspan fill="#667A91">  ·  </tspan><tspan fill="#D0AAFF">RAG</tspan><tspan fill="#667A91">  ·  </tspan><tspan fill="#D0AAFF">AI Agents</tspan></text>
+  <text x="82" y="279" font-size="25" fill="#B7C7D9">Building AI tools with evidence you can trace.</text>
+
+  <g font-size="21" fill="#00F5D4">
+    <rect x="82" y="308" width="112" height="42" rx="7" fill="#00F5D4" fill-opacity="0.07" stroke="#00F5D4" stroke-opacity="0.32"/>
+    <text x="102" y="336">Python</text>
+    <rect x="208" y="308" width="125" height="42" rx="7" fill="#00F5D4" fill-opacity="0.07" stroke="#00F5D4" stroke-opacity="0.32"/>
+    <text x="228" y="336">FastAPI</text>
+    <rect x="347" y="308" width="155" height="42" rx="7" fill="#00F5D4" fill-opacity="0.07" stroke="#00F5D4" stroke-opacity="0.32"/>
+    <text x="367" y="336">LangGraph</text>
+  </g>
+
+  <path d="M82 385H960" stroke="url(#accent)" stroke-opacity="0.3"/>
+  <g fill="#BBCBDD" font-size="21">
+    <text x="82" y="427">mghorbani-dev.ir</text>
+    <text x="285" y="427" fill="#536C84">/</text>
+    <text x="311" y="427">@m-ghorbani-dev</text>
+    <text x="530" y="427" fill="#536C84">/</text>
+    <text x="556" y="427" fill="#C6A1F5">Noafraz Team</text>
+  </g>
+
+  <g>
+    <rect x="1050" y="91" width="470" height="300" rx="18" fill="#0B1425" fill-opacity="0.76" stroke="#9CB0D6" stroke-opacity="0.22"/>
+    <path d="M1050 141H1520" stroke="#9CB0D6" stroke-opacity="0.14"/>
+    <circle cx="1076" cy="117" r="4" fill="#4C657F"/>
+    <circle cx="1092" cy="117" r="4" fill="#4C657F"/>
+    <circle cx="1108" cy="117" r="4" fill="#00F5D4"/>
+    <text x="1140" y="123" font-size="16" letter-spacing="1.2" fill="#AFC1D7">FROM CONTEXT TO ANSWER</text>
+    <text x="1080" y="183" font-size="15" letter-spacing="2" fill="#91A6C1">RETRIEVAL-AUGMENTED GENERATION</text>
+
+    <path d="M1130 255H1443" stroke="url(#flow)" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="m1215 249 7 6-7 6m137-12 7 6-7 6" stroke="#92A7C3" stroke-width="2" fill="none"/>
+    <rect x="1085" y="218" width="88" height="74" rx="13" fill="#10313B" stroke="#00F5D4" stroke-opacity="0.6"/>
+    <path d="M1117 238h18l8 8v26h-26zM1135 238v9h8M1123 253h13m-13 6h13m-13 6h8" fill="none" stroke="#91F2DE" stroke-width="1.8" stroke-linejoin="round"/>
+
+    <rect x="1241" y="218" width="88" height="74" rx="13" fill="#10313B" stroke="#00F5D4" stroke-opacity="0.6"/>
+    <g stroke="#91F2DE" stroke-width="1.8" fill="none">
+      <ellipse cx="1285" cy="242" rx="16" ry="6"/>
+      <path d="M1269 242v24c0 8 32 8 32 0v-24m-32 12c0 8 32 8 32 0"/>
+    </g>
+
+    <rect x="1397" y="218" width="88" height="74" rx="13" fill="#33254F" stroke="#C580FF" stroke-opacity="0.7"/>
+    <text x="1417" y="263" font-size="21" font-weight="700" fill="#E4CEFF">LLM</text>
+    <g font-size="16" fill="#AFC1D7" text-anchor="middle">
+      <text x="1129" y="318">Context</text>
+      <text x="1285" y="318">Retrieve</text>
+      <text x="1441" y="318">Generate</text>
+    </g>
+    <circle cx="1087" cy="357" r="3.5" fill="#00F5D4"/>
+    <text x="1101" y="363" font-size="18" fill="#CAD8E8">Answers grounded in sources.</text>
+  </g>
+</svg>
